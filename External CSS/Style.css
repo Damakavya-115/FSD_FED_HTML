@@ -1,0 +1,31 @@
+body
+{
+background-color:aqua;
+font-family:monospace;
+text-align:center;
+}
+/* styling of heading*/
+h1
+{
+color:darkblue;
+font-size: 20px;
+}
+/* styling of paragraph*/
+p
+{
+ color:darkgreen;
+ font-size: 50px;
+}
+/* styling of second*/
+ h2
+ {
+color:deeppink;
+ }
+/* styling of button*/
+ button
+ {
+ background-color:darkgrey;
+ color:darkgoldenrod;
+  border: none;       
+ }
+ 
