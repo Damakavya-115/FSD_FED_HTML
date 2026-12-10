@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARRAYS OBJECTS</title>
+</head>
+<body>
+<script>
+let employees=[
+ {id:101, name: "sai", age: 18, salary: 50000, department:"CSE"},
+{id:102, name: "deva", age: 20, salary: 80000, department:"EEE"},
+ {id:103, name: "pavan", age: 15, salary: 70000, department:"ECE"},
+{id:104, name: "mahesh", age: 30, salary: 90000, department:"CS&IT"},
+];
+console.log(employees);
+for(let emp of employees){
+ document.write(emp.id+" "+emp.name+" "+emp.age+" "+emp.salary+" "+emp.department+"<br>",);
+ }
+
+
+let employeeNames=employees
+ .filter((emp)=> emp.salary>30000)
+ .map((emp)=>emp.name);
+document.write("Employees with salary greater then 30000: "+employeeNames.join(" ,"));
+
+
+let totalSalary=employees.reduce((sum, emp)=>sum +emp.salary,0);
+document.write("<br> Total Salary:"+totalSalary);
+
+
+let averageSalary=totalSalary/employees.length;
+document.write("<br>Average Salary:"+averageSalary);
+
+
+let employeeswithsalaryincreased=employees.map((emp)=>{emp.salary+=emp.salary*0.1;});
+document.write("<br>Employees with salary increased");
+ document.write(employeeswithsalaryincreased.map((emp)=>emp.name).join(" ,"),);
+
+
+ let cseemp=employees.filter((emp)=>emp.department==="CSE");
+ document.write("<br> Employeees in CSE department:");
+ document.write(cseemp.map((emp)=>emp.name).join(" ,"));
+</script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
